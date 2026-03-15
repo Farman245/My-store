@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Qari Hosiery Store | Wholesale Supplier Faisalabad</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            800: '#0f172a',
+                            900: '#0a192f',
+                            950: '#050d1a',
+                        },
+                        gold: {
+                            400: '#e5c158',
+                            500: '#d4af37',
+                            600: '#b5952f',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        .hero-pattern {
+            background-image: radial-gradient(rgba(212, 175, 55, 0.1) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #f3e5ab 0%, #d4af37 50%, #b5952f 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .premium-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .premium-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px -15px rgba(212, 175, 55, 0.15);
+            border-bottom-color: #d4af37;
+        }
+        
+        .icon-wrapper {
+            transition: all 0.4s ease;
+        }
+        .premium-card:hover .icon-wrapper {
+            transform: scale(1.1);
+            background-color: #0a192f;
+            color: #d4af37;
+        }
+
+        @keyframes pulse-green {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        .whatsapp-float {
+            animation: pulse-green 2s infinite;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-navy-900/95 backdrop-blur-md shadow-lg py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <div class="flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+                <i class="fa-solid fa-crown text-gold-500 text-2xl"></i>
+                <span class="font-serif text-xl md:text-2xl font-bold text-white tracking-wide">New Qari <span class="text-gold-500">Hosiery</span></span>
+            </div>
+            
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#about" class="text-gray-300 hover:text-gold-500 transition font-medium text-sm uppercase tracking-wider">About</a>
+                <a href="#products" class="text-gray-300 hover:text-gold-500 transition font-medium text-sm uppercase tracking-wider">Products</a>
+                <a href="#features" class="text-gray-300 hover:text-gold-500 transition font-medium text-sm uppercase tracking-wider">Why Us</a>
+                <a href="https://wa.me/923065378112" target="_blank" class="bg-[#25D366] hover:bg-[#1ebd5a] text-white px-5 py-2 rounded-full font-medium transition shadow-lg flex items-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    Contact Now
+                </a>
+            </div>
+
+            <button id="mobile-btn" class="md:hidden text-gold-500 text-2xl focus:outline-none">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+        
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-900 border-t border-navy-800 absolute w-full left-0 top-full shadow-xl">
+            <div class="flex flex-col px-4 py-6 space-y-4 text-center">
+                <a href="#about" class="mobile-link text-gray-300 hover:text-gold-500 text-lg font-medium">About Us</a>
+                <a href="#products" class="mobile-link text-gray-300 hover:text-gold-500 text-lg font-medium">Products</a>
+                <a href="#features" class="mobile-link text-gray-300 hover:text-gold-500 text-lg font-medium">Why Us</a>
+                <a href="https://wa.me/923065378112" target="_blank" class="bg-[#25D366] text-white px-6 py-3 rounded-full font-medium mx-auto inline-flex items-center gap-2 w-max">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 md:pt-48 md:pb-32 bg-navy-900 overflow-hidden flex items-center min-h-[90vh]">
+        <div class="absolute inset-0 hero-pattern opacity-30"></div>
+        <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-b from-navy-900/50 to-navy-950/90 pointer-events-none"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center z-10">
+            <span class="inline-block py-1 px-3 rounded-full bg-gold-500/10 border border-gold-500/30 text-gold-400 font-medium text-sm tracking-widest uppercase mb-6">
+                Premium Quality • Wholesale Rates
+            </span>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-serif font-bold text-white leading-tight mb-6 drop-shadow-lg">
+                New Qari Hosiery Store <br> 
+                <span class="gold-gradient-text text-3xl md:text-5xl lg:text-6xl mt-2 block">Faisalabad</span>
+            </h1>
+            <p class="mt-4 max-w-2xl mx-auto text-lg md:text-xl text-gray-300 font-light mb-10">
+                Trusted Wholesale Supplier for Retailers Across Pakistan. Stock your shop with premium quality hosiery at unbeatable wholesale prices.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://wa.me/923065378112" target="_blank" class="bg-[#25D366] hover:bg-[#1ebd5a] text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 shadow-[0_0_20px_rgba(37,211,102,0.4)] hover:shadow-[0_0_30px_rgba(37,211,102,0.6)] flex items-center justify-center gap-3 transform hover:-translate-y-1">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    Get Wholesale Rates
+                </a>
+                <a href="#products" class="bg-transparent border-2 border-gold-500 text-gold-500 hover:bg-gold-500 hover:text-navy-900 px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 flex items-center justify-center transform hover:-translate-y-1">
+                    View Products
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Business -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2 relative">
+                    <div class="absolute inset-0 bg-gold-500 transform translate-x-4 translate-y-4 rounded-2xl opacity-20"></div>
+                    <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Hosiery Products" class="rounded-2xl shadow-xl relative z-10 w-full object-cover h-[400px]">
+                </div>
+                <div class="md:w-1/2">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-12 h-1 bg-gold-500"></div>
+                        <h4 class="text-gold-500 font-semibold uppercase tracking-wider">About Our Business</h4>
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-serif font-bold text-navy-900 mb-6">Empowering Retailers with Quality Supply</h2>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                        Located in the textile hub of Faisalabad, <strong>New Qari Hosiery Store</strong> has established itself as a cornerstone for shopkeepers and retailers nationwide. We specialize in providing a consistent, high-quality supply of hosiery garments that guarantee customer satisfaction for your retail business.
+                    </p>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-8">
+                        Our commitment is simple: Premium products, genuine wholesale pricing, and reliable delivery.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 border-t border-gray-100 pt-8">
+                        <div>
+                            <h4 class="text-4xl font-bold text-navy-900 mb-2 font-serif">100%</h4>
+                            <p class="text-gray-500 font-medium">Wholesale Rates</p>
+                        </div>
+                        <div>
+                            <h4 class="text-4xl font-bold text-navy-900 mb-2 font-serif">24/7</h4>
+                            <p class="text-gray-500 font-medium">Order Booking</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Categories Section -->
+    <section id="products" class="py-24 bg-gray-50 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="flex items-center justify-center gap-3 mb-4">
+                    <div class="w-8 h-1 bg-gold-500"></div>
+                    <h4 class="text-gold-500 font-semibold uppercase tracking-wider">Our Inventory</h4>
+                    <div class="w-8 h-1 bg-gold-500"></div>
+                </div>
+                <h2 class="text-3xl md:text-5xl font-serif font-bold text-navy-900 mb-6">Premium Hosiery Categories</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="premium-card bg-white rounded-2xl p-8 border border-gray-100 border-b-4 border-b-transparent shadow-premium group cursor-pointer">
+                    <div class="icon-wrapper w-16 h-16 rounded-full bg-gold-50 flex items-center justify-center text-gold-500 text-3xl mb-6">
+                        <i class="fa-solid fa-socks"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-3 group-hover:text-gold-500 transition-colors">Cotton Socks</h3>
+                    <p class="text-gray-500 mb-4 line-clamp-3">High-quality, durable, and comfortable cotton socks available in multiple colors.</p>
+                </div>
+
+                <div class="premium-card bg-white rounded-2xl p-8 border border-gray-100 border-b-4 border-b-transparent shadow-premium group cursor-pointer">
+                    <div class="icon-wrapper w-16 h-16 rounded-full bg-gold-50 flex items-center justify-center text-gold-500 text-3xl mb-6">
+                        <i class="fa-solid fa-shirt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-3 group-hover:text-gold-500 transition-colors">Men's Vests (Baniyan)</h3>
+                    <p class="text-gray-500 mb-4 line-clamp-3">Breathable, sweat-absorbent premium cotton vests for daily wear.</p>
+                </div>
+
+                <div class="premium-card bg-white rounded-2xl p-8 border border-gray-100 border-b-4 border-b-transparent shadow-premium group cursor-pointer">
+                    <div class="icon-wrapper w-16 h-16 rounded-full bg-gold-50 flex items-center justify-center text-gold-500 text-3xl mb-6">
+                        <i class="fa-solid fa-hat-baseball"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-3 group-hover:text-gold-500 transition-colors">Caps & Headwear</h3>
+                    <p class="text-gray-500 mb-4 line-clamp-3">Stylish and protective caps including sports caps, traditional wear, and winter beanies.</p>
+                </div>
+
+                <div class="premium-card bg-white rounded-2xl p-8 border border-gray-100 border-b-4 border-b-transparent shadow-premium group cursor-pointer">
+                    <div class="icon-wrapper w-16 h-16 rounded-full bg-gold-50 flex items-center justify-center text-gold-500 text-3xl mb-6">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-3 group-hover:text-gold-500 transition-colors">Hosiery Undergarments</h3>
+                    <p class="text-gray-500 mb-4 line-clamp-3">Complete range of innerwear and undergarments manufactured with soft hosiery fabrics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Retailers Choose Us -->
+    <section id="features" class="py-24 bg-navy-900 text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-5xl font-serif font-bold text-white mb-6">Why Retailers Choose Us</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                <div class="flex gap-6 items-start bg-navy-800 p-8 rounded-2xl border border-navy-800 hover:border-gold-500/30 transition-colors">
+                    <div class="flex-shrink-0 w-14 h-14 rounded-full bg-gold-500/10 border border-gold-500/20 flex items-center justify-center text-gold-400 text-2xl">
+                        <i class="fa-solid fa-tags"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-white mb-3">Genuine Wholesale Rates</h3>
+                        <p class="text-gray-400 leading-relaxed">Maximize your retail profit margins. We offer factory-direct wholesale pricing.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6 items-start bg-navy-800 p-8 rounded-2xl border border-navy-800 hover:border-gold-500/30 transition-colors">
+                    <div class="flex-shrink-0 w-14 h-14 rounded-full bg-gold-500/10 border border-gold-500/20 flex items-center justify-center text-gold-400 text-2xl">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-white mb-3">Reliable Supply Chain</h3>
+                        <p class="text-gray-400 leading-relaxed">Never face stock-outs. We ensure timely dispatch across all cities in Pakistan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer id="contact" class="bg-navy-950 text-white pt-20 pb-10 border-t border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 mb-16">
+                <div>
+                    <div class="flex items-center gap-2 mb-6">
+                        <i class="fa-solid fa-crown text-gold-500 text-3xl"></i>
+                        <span class="font-serif text-2xl font-bold text-white tracking-wide">New Qari <span class="text-gold-500">Hosiery</span></span>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        Your trusted wholesale partner in Faisalabad.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-6 font-serif tracking-wide">Contact Information</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-[#25D366]/10 flex items-center justify-center text-[#25D366] shrink-0">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                            </div>
+                            <div class="pt-2">
+                                <h4 class="text-white font-medium">WhatsApp</h4>
+                                <p class="text-gray-400 font-semibold text-lg">0306 5378112</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-navy-800 pt-8 flex flex-col md:flex-row justify-between items-center text-gray-500 text-sm">
+                <p>&copy; 2026 New Qari Hosiery Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/923065378112" target="_blank" class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl hover:bg-[#1ebd5a] transition-colors whatsapp-float" aria-label="Contact on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Minimal JavaScript -->
+    <script>
+        const mobileBtn = document.getElementById('mobile-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = mobileBtn.querySelector('i');
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            }
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileBtn.querySelector('i').classList.remove('fa-xmark');
+                mobileBtn.querySelector('i').classList.add('fa-bars');
+            });
+        });
+
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('shadow-lg');
+                navbar.classList.replace('py-4', 'py-2');
+            } else {
+                navbar.classList.remove('shadow-lg');
+                navbar.classList.replace('py-2', 'py-4');
+            }
+        });
+    </script>
+</body>
+</html>
+
+
